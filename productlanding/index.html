@@ -1,0 +1,636 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aura Ring - The Future of Health Tracking</title>
+    <meta name="description" content="Track sleep, activity, and heart rate with Aura Ring. Premium AI-powered smart ring designed for continuous wellness tracking in a minimalist form.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Loading Screen -->
+    <div id="preloader">
+        <div class="loader" id="loader-spinner" role="status" aria-label="Loading page content"></div>
+    </div>
+
+    <!-- Toast Notifications Container -->
+    <div id="toast-container" aria-live="polite" aria-atomic="true"></div>
+
+    <!-- Navigation Bar -->
+    <header id="main-header">
+        <div class="container nav-container">
+            <a href="#" class="logo" id="logo-home">
+                <i class="fa-solid fa-ring logo-icon" aria-hidden="true"></i>
+                <span>AURA</span>
+            </a>
+            
+            <nav class="nav-menu" id="nav-menu-bar">
+                <a href="#hero" class="nav-link active" id="nav-home">Home</a>
+                <a href="#features" class="nav-link" id="nav-features">Features</a>
+                <a href="#gallery" class="nav-link" id="nav-gallery">Gallery</a>
+                <a href="#pricing" class="nav-link" id="nav-pricing">Pricing</a>
+                <a href="#testimonials" class="nav-link" id="nav-testimonials">Testimonials</a>
+                <a href="#faq" class="nav-link" id="nav-faq">FAQ</a>
+                <a href="#contact" class="nav-link" id="nav-contact">Contact</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="theme-toggle" id="theme-toggler" aria-label="Toggle dark mode">
+                    <i class="fa-solid fa-moon" aria-hidden="true"></i>
+                    <i class="fa-solid fa-sun" aria-hidden="true"></i>
+                </button>
+                <button class="hamburger" id="hamburger-menu" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-menu-bar">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="container hero-grid">
+            <div class="hero-content reveal reveal-fade-up">
+                <div class="badge">
+                    <i class="fa-solid fa-sparkles" aria-hidden="true"></i>
+                    <span>Pre-Order Aura Ring Gen-3 Now</span>
+                </div>
+                <h1 id="hero-title">Wellness tracking, refined. <br><span class="gradient-text">Aura Smart Ring</span></h1>
+                <p class="hero-subtitle">
+                    A beautiful, ultra-lightweight smart ring that measures sleep, heart rate, temperature, and blood oxygen levels from your finger with medical-grade precision. Powered by next-gen AI biometrics.
+                </p>
+                <div class="hero-btns">
+                    <button class="btn btn-primary" id="btn-hero-buy-now">
+                        <i class="fa-solid fa-bag-shopping" aria-hidden="true"></i> Buy Now
+                    </button>
+                    <a href="#features" class="btn btn-secondary" id="btn-hero-learn-more">
+                        Learn More <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Product Image Slider -->
+            <div class="hero-slider-container reveal reveal-zoom-in delay-200">
+                <div class="slider-wrapper" id="slider-wrapper-inner">
+                    <div class="slide" id="slide-0">
+                        <img src="images/hero.png" alt="Aura Ring floating on its charging dock">
+                    </div>
+                    <div class="slide" id="slide-1">
+                        <img src="images/product1.png" alt="Inner biosensors glowing with red infrared monitoring light">
+                    </div>
+                    <div class="slide" id="slide-2">
+                        <img src="images/product2.png" alt="Three color variants of Aura Ring in silver, rose gold, and black">
+                    </div>
+                    <div class="slide" id="slide-3">
+                        <img src="images/product3.png" alt="Mobile companion app showing detailed health tracking data">
+                    </div>
+                </div>
+                
+                <!-- Slider Arrows -->
+                <button class="slider-arrow arrow-prev" id="slider-btn-prev" aria-label="Previous image">
+                    <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
+                </button>
+                <button class="slider-arrow arrow-next" id="slider-btn-next" aria-label="Next image">
+                    <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+                </button>
+                
+                <!-- Indicators -->
+                <div class="slider-dots" id="slider-dots-indicators">
+                    <span class="dot active" data-index="0" aria-label="Slide 1 of 4" role="button"></span>
+                    <span class="dot" data-index="1" aria-label="Slide 2 of 4" role="button"></span>
+                    <span class="dot" data-index="2" aria-label="Slide 3 of 4" role="button"></span>
+                    <span class="dot" data-index="3" aria-label="Slide 4 of 4" role="button"></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <h2 class="reveal reveal-fade-up">Features designed for your life</h2>
+            <p class="section-subtitle reveal reveal-fade-up delay-100">
+                Packed with advanced sensors and optimized algorithms, Aura Ring operates continuously in the background to provide deep insights without distraction.
+            </p>
+            
+            <div class="features-grid">
+                <!-- Card 1 -->
+                <div class="feature-card reveal reveal-fade-up" id="feature-1">
+                    <div class="feature-icon-wrapper">
+                        <i class="fa-solid fa-bolt" aria-hidden="true"></i>
+                    </div>
+                    <h3>Fast Performance</h3>
+                    <p>Powered by our ultra-efficient Cortex-M0 processor for ultra-low latency sync and instantaneous sensor response.</p>
+                </div>
+                <!-- Card 2 -->
+                <div class="feature-card reveal reveal-fade-up delay-100" id="feature-2">
+                    <div class="feature-icon-wrapper">
+                        <i class="fa-solid fa-gem" aria-hidden="true"></i>
+                    </div>
+                    <h3>Premium Design</h3>
+                    <p>Forged from aerospace-grade titanium with a scratch-resistant diamond-like carbon coating. Seamless and hypoallergenic.</p>
+                </div>
+                <!-- Card 3 -->
+                <div class="feature-card reveal reveal-fade-up delay-200" id="feature-3">
+                    <div class="feature-icon-wrapper">
+                        <i class="fa-solid fa-shield-halved" aria-hidden="true"></i>
+                    </div>
+                    <h3>Secure Payment</h3>
+                    <p>Built-in encrypted NFC token allows you to complete contactless checkouts seamlessly with a simple hand gesture.</p>
+                </div>
+                <!-- Card 4 -->
+                <div class="feature-card reveal reveal-fade-up" id="feature-4">
+                    <div class="feature-icon-wrapper">
+                        <i class="fa-solid fa-cloud-arrow-up" aria-hidden="true"></i>
+                    </div>
+                    <h3>Cloud Sync</h3>
+                    <p>Your health data is automatically and securely backed up to your encrypted private profile in the Aura Wellness Cloud.</p>
+                </div>
+                <!-- Card 5 -->
+                <div class="feature-card reveal reveal-fade-up delay-100" id="feature-5">
+                    <div class="feature-icon-wrapper">
+                        <i class="fa-solid fa-brain" aria-hidden="true"></i>
+                    </div>
+                    <h3>AI Powered Insights</h3>
+                    <p>Our machine learning engine learns your circadian rhythms, Sleep Score, and Readiness Index to give personalized coaching tips.</p>
+                </div>
+                <!-- Card 6 -->
+                <div class="feature-card reveal reveal-fade-up delay-200" id="feature-6">
+                    <div class="feature-icon-wrapper">
+                        <i class="fa-solid fa-headset" aria-hidden="true"></i>
+                    </div>
+                    <h3>24/7 Support</h3>
+                    <p>Get instant access to wellness experts and priority product support directly from within the Aura mobile application.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <h2 class="reveal reveal-fade-up">Designed to be worn, everywhere</h2>
+            <p class="section-subtitle reveal reveal-fade-up delay-100">
+                Explore the premium aesthetics and meticulous craftsmanship of the Aura Ring inside and out.
+            </p>
+            
+            <div class="gallery-grid">
+                <!-- Gallery 1 -->
+                <div class="gallery-item reveal reveal-zoom-in" data-src="images/hero.png" id="gallery-item-1">
+                    <img src="images/hero.png" alt="Aura Ring floating on its charger">
+                    <div class="gallery-overlay">
+                        <h3>Charger Dock</h3>
+                        <span>Magnetic Qi charging base</span>
+                    </div>
+                </div>
+                <!-- Gallery 2 -->
+                <div class="gallery-item reveal reveal-zoom-in delay-100" data-src="images/product1.png" id="gallery-item-2">
+                    <img src="images/product1.png" alt="Aura Ring interior biosensors">
+                    <div class="gallery-overlay">
+                        <h3>Biosensors</h3>
+                        <span>Red and green light PPG sensors</span>
+                    </div>
+                </div>
+                <!-- Gallery 3 -->
+                <div class="gallery-item reveal reveal-zoom-in delay-200" data-src="images/product2.png" id="gallery-item-3">
+                    <img src="images/product2.png" alt="Multiple finishes row">
+                    <div class="gallery-overlay">
+                        <h3>Metal Finishes</h3>
+                        <span>Black, gold, and titanium</span>
+                    </div>
+                </div>
+                <!-- Gallery 4 -->
+                <div class="gallery-item reveal reveal-zoom-in" data-src="images/product3.png" id="gallery-item-4">
+                    <img src="images/product3.png" alt="Aura mobile health app">
+                    <div class="gallery-overlay">
+                        <h3>Aura Mobile App</h3>
+                        <span>Sleep and heart analytics charts</span>
+                    </div>
+                </div>
+                <!-- Gallery 5 (Reuse product 1) -->
+                <div class="gallery-item reveal reveal-zoom-in delay-100" data-src="images/product1.png" id="gallery-item-5">
+                    <img src="images/product1.png" alt="Sensors close up view">
+                    <div class="gallery-overlay">
+                        <h3>Macro View</h3>
+                        <span>Seamless hypoallergenic resin inner wall</span>
+                    </div>
+                </div>
+                <!-- Gallery 6 (Reuse hero) -->
+                <div class="gallery-item reveal reveal-zoom-in delay-200" data-src="images/hero.png" id="gallery-item-6">
+                    <img src="images/hero.png" alt="Active wearable style">
+                    <div class="gallery-overlay">
+                        <h3>Aesthetic Look</h3>
+                        <span>Elegant profile suitable for any look</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" aria-hidden="true" role="dialog">
+        <div class="lightbox-content">
+            <button class="lightbox-close" id="lightbox-btn-close" aria-label="Close lightbox">&times;</button>
+            <button class="lightbox-nav lightbox-prev" id="lightbox-btn-prev" aria-label="Previous image">
+                <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
+            </button>
+            <img src="" alt="" class="lightbox-img" id="lightbox-img-element">
+            <button class="lightbox-nav lightbox-next" id="lightbox-btn-next" aria-label="Next image">
+                <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+            </button>
+        </div>
+    </div>
+
+    <!-- Statistics Section -->
+    <section id="stats" class="stats">
+        <div class="container stats-grid">
+            <div class="stats-item">
+                <h2 class="counter-number" data-target="10000" id="stat-customers">0</h2>
+                <p>Customers Active</p>
+            </div>
+            <div class="stats-item">
+                <h2 class="counter-number" data-target="500" id="stat-reviews">0</h2>
+                <p>5-Star Reviews</p>
+            </div>
+            <div class="stats-item">
+                <h2 class="counter-number" data-target="99" id="stat-satisfaction">0</h2>
+                <p>% User Satisfaction</p>
+            </div>
+            <div class="stats-item">
+                <h2 class="counter-number" data-target="50" id="stat-countries">0</h2>
+                <p>Countries Shipped</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="pricing">
+        <div class="container">
+            <h2 class="reveal reveal-fade-up">Choose the right fit for you</h2>
+            <p class="section-subtitle reveal reveal-fade-up delay-100">
+                Unlock full access to the Aura app dashboard and health report generation. All plans include standard hardware warranty.
+            </p>
+            
+            <div class="pricing-grid">
+                <!-- Plan 1 -->
+                <div class="pricing-card reveal reveal-fade-up" id="plan-card-starter">
+                    <div class="pricing-header">
+                        <h3>Starter</h3>
+                        <p class="pricing-desc">Essential wellness telemetry.</p>
+                    </div>
+                    <div class="pricing-price" id="plan-price-starter">₹499 <span>/ month</span></div>
+                    <ul class="pricing-features">
+                        <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i> 5 Core Health Metrics</li>
+                        <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Sleep Score Tracking</li>
+                        <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Standard App Access</li>
+                        <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Email Support</li>
+                        <li class="disabled"><i class="fa-solid fa-circle-xmark" aria-hidden="true"></i> Direct AI Coaching</li>
+                        <li class="disabled"><i class="fa-solid fa-circle-xmark" aria-hidden="true"></i> Dedicated Account Manager</li>
+                    </ul>
+                    <button class="btn btn-secondary select-plan-btn" data-plan="Starter" id="btn-select-starter">Choose Starter</button>
+                </div>
+                
+                <!-- Plan 2 (Recommended) -->
+                <div class="pricing-card recommended reveal reveal-fade-up delay-100" id="plan-card-professional">
+                    <span class="pricing-ribbon">Recommended</span>
+                    <div class="pricing-header">
+                        <h3>Professional</h3>
+                        <p class="pricing-desc">Advanced wellness tracking & alerts.</p>
+                    </div>
+                    <div class="pricing-price" id="plan-price-professional">₹999 <span>/ month</span></div>
+                    <ul class="pricing-features">
+                        <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i> 15 Advanced Health Metrics</li>
+                        <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Deep Sleep & REM Analytics</li>
+                        <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Real-time Haptic Alerts</li>
+                        <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Priority Email Support</li>
+                        <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Personalized AI Coaching Tips</li>
+                        <li class="disabled"><i class="fa-solid fa-circle-xmark" aria-hidden="true"></i> Dedicated Account Manager</li>
+                    </ul>
+                    <button class="btn btn-primary select-plan-btn" data-plan="Professional" id="btn-select-professional">Choose Professional</button>
+                </div>
+                
+                <!-- Plan 3 -->
+                <div class="pricing-card reveal reveal-fade-up delay-200" id="plan-card-enterprise">
+                    <div class="pricing-header">
+                        <h3>Enterprise</h3>
+                        <p class="pricing-desc">Continuous care & consultation.</p>
+                    </div>
+                    <div class="pricing-price" id="plan-price-enterprise">₹1999 <span>/ month</span></div>
+                    <ul class="pricing-features">
+                        <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Unlimited Health Telemetry</li>
+                        <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Complete Biometric Exports</li>
+                        <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Advanced Heart Rate Variability</li>
+                        <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i> 24/7 Phone & Web Support</li>
+                        <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Full AI Coaching Integration</li>
+                        <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Dedicated Wellness Manager</li>
+                    </ul>
+                    <button class="btn btn-secondary select-plan-btn" data-plan="Enterprise" id="btn-select-enterprise">Choose Enterprise</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <h2 class="reveal reveal-fade-up">Hear from our active users</h2>
+            <p class="section-subtitle reveal reveal-fade-up delay-100">
+                Thousands of athletes, biohackers, and wellness-focused individuals rely on Aura Ring to optimize their daily routines.
+            </p>
+            
+            <div class="testimonials-grid">
+                <!-- Testimonial 1 -->
+                <div class="testimonial-card reveal reveal-fade-up" id="testimonial-1">
+                    <div class="testimonial-stars" aria-label="5 out of 5 stars">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">
+                        "The sleep analytics are a game-changer. I discovered how caffeine late in the day affected my REM sleep, and the Ring itself is so light I forget it's even on my hand."
+                    </p>
+                    <div class="testimonial-user">
+                        <img src="images/users/user1.png" alt="Portrait of Sarah Jenkins" class="testimonial-avatar">
+                        <div>
+                            <span class="testimonial-name">Sarah Jenkins</span>
+                            <span class="testimonial-title">Fitness Coach & Triathlete</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Testimonial 2 -->
+                <div class="testimonial-card reveal reveal-fade-up delay-100" id="testimonial-2">
+                    <div class="testimonial-stars" aria-label="5 out of 5 stars">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">
+                        "I use the NFC payment function at my local grocery store every single day. The AI sleep sync insights are remarkably accurate, helping me schedule recovery blocks."
+                    </p>
+                    <div class="testimonial-user">
+                        <img src="images/users/user2.png" alt="Portrait of David Miller" class="testimonial-avatar">
+                        <div>
+                            <span class="testimonial-name">David Miller</span>
+                            <span class="testimonial-title">Software Engineer</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Testimonial 3 -->
+                <div class="testimonial-card reveal reveal-fade-up delay-200" id="testimonial-3">
+                    <div class="testimonial-stars" aria-label="5 out of 5 stars">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">
+                        "I've worn other fitness bands, but nothing matches the sheer convenience of the Aura Ring. The battery life is stellar—lasting full 6 days on a charge."
+                    </p>
+                    <div class="testimonial-user">
+                        <div class="testimonial-avatar-initials">EC</div>
+                        <div>
+                            <span class="testimonial-name">Elena Carter</span>
+                            <span class="testimonial-title">Wellness Columnist</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Accordion Section -->
+    <section id="faq" class="faq">
+        <div class="container">
+            <h2 class="reveal reveal-fade-up">Frequently Asked Questions</h2>
+            <p class="section-subtitle reveal reveal-fade-up delay-100">
+                Have questions? We've compiled the most common queries regarding sizing, battery, returns, and integrations.
+            </p>
+            
+            <div class="faq-container">
+                <!-- Accordion Item 1 -->
+                <div class="faq-item reveal reveal-fade-up" id="faq-item-1">
+                    <div class="faq-header" id="faq-header-1" aria-expanded="false" aria-controls="faq-body-1" role="button">
+                        <span>Is shipping free?</span>
+                        <div class="faq-icon"><i class="fa-solid fa-chevron-down" aria-hidden="true"></i></div>
+                    </div>
+                    <div class="faq-body" id="faq-body-1" role="region" aria-labelledby="faq-header-1">
+                        <div class="faq-body-content">
+                            Yes! We offer free express shipping worldwide on all Aura Ring orders, including our free sizing kit which ships immediately after order placement.
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Accordion Item 2 -->
+                <div class="faq-item reveal reveal-fade-up delay-100" id="faq-item-2">
+                    <div class="faq-header" id="faq-header-2" aria-expanded="false" aria-controls="faq-body-2" role="button">
+                        <span>What is the warranty?</span>
+                        <div class="faq-icon"><i class="fa-solid fa-chevron-down" aria-hidden="true"></i></div>
+                    </div>
+                    <div class="faq-body" id="faq-body-2" role="region" aria-labelledby="faq-header-2">
+                        <div class="faq-body-content">
+                            Every Aura Ring comes with a 1-Year limited manufacturer's warranty covering all sensor degradation or factory defects. Starter, Professional, and Enterprise plans offer options for extended coverage.
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Accordion Item 3 -->
+                <div class="faq-item reveal reveal-fade-up delay-200" id="faq-item-3">
+                    <div class="faq-header" id="faq-header-3" aria-expanded="false" aria-controls="faq-body-3" role="button">
+                        <span>Can I return the product?</span>
+                        <div class="faq-icon"><i class="fa-solid fa-chevron-down" aria-hidden="true"></i></div>
+                    </div>
+                    <div class="faq-body" id="faq-body-3" role="region" aria-labelledby="faq-header-3">
+                        <div class="faq-body-content">
+                            We offer a 30-day trial period. If you are not completely satisfied with your ring size, finish, or software functionality, you can return it for a full refund or exchange.
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Accordion Item 4 -->
+                <div class="faq-item reveal reveal-fade-up" id="faq-item-4">
+                    <div class="faq-header" id="faq-header-4" aria-expanded="false" aria-controls="faq-body-4" role="button">
+                        <span>Is online payment secure?</span>
+                        <div class="faq-icon"><i class="fa-solid fa-chevron-down" aria-hidden="true"></i></div>
+                    </div>
+                    <div class="faq-body" id="faq-body-4" role="region" aria-labelledby="faq-header-4">
+                        <div class="faq-body-content">
+                            Absolutely. We encrypt all payment transactions using industry-standard SSL certificates. In-ring contactless NFC payments use hardware-level tokenization so your physical card data is never shared.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section id="newsletter" class="newsletter">
+        <div class="container newsletter-content">
+            <h2 class="reveal reveal-fade-up">Get wellness insights delivered</h2>
+            <p class="reveal reveal-fade-up delay-100">Subscribe to our newsletter to receive the latest updates, special offers, and recovery tips from health science experts.</p>
+            
+            <form class="newsletter-form reveal reveal-fade-up delay-200" id="newsletter-form-action" novalidate>
+                <input type="email" placeholder="Your Email Address" id="newsletter-email-input" aria-label="Email address for subscription" required>
+                <button type="submit" class="btn" id="btn-newsletter-subscribe">Subscribe</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Contact & Form Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="reveal reveal-fade-up">Connect with our support team</h2>
+            <p class="section-subtitle reveal reveal-fade-up delay-100">
+                Have bulk orders, partnership inquiries, or general sizing questions? Reach out and we will contact you within 24 hours.
+            </p>
+            
+            <div class="contact-container reveal reveal-zoom-in">
+                <!-- Info Column -->
+                <div class="contact-info">
+                    <div class="contact-info-title">
+                        <h3>Aura Wellness HQ</h3>
+                        <p>We're dedicated to helping you live a healthier, more optimized life.</p>
+                    </div>
+                    
+                    <div class="contact-details">
+                        <div class="contact-detail-item">
+                            <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+                            <span>100 Biometric Way, Silicon Valley, CA 94025</span>
+                        </div>
+                        <div class="contact-detail-item">
+                            <i class="fa-solid fa-phone" aria-hidden="true"></i>
+                            <span>+1 (800) 555-AURA (2872)</span>
+                        </div>
+                        <div class="contact-detail-item">
+                            <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+                            <span>support@auraring.com</span>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-socials">
+                        <a href="https://twitter.com" target="_blank" aria-label="X (formerly Twitter)"><i class="fa-brands fa-x-twitter" aria-hidden="true"></i></a>
+                        <a href="https://instagram.com" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+                        <a href="https://linkedin.com" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a>
+                    </div>
+                </div>
+                
+                <!-- Form Column -->
+                <div class="contact-form-wrapper">
+                    <form id="contact-form-action" novalidate>
+                        <!-- Name Field -->
+                        <div class="form-group" id="group-name">
+                            <label for="contact-name">Name</label>
+                            <input type="text" id="contact-name" class="form-control" placeholder="John Doe" required>
+                            <span class="form-error" id="error-name">Name is required</span>
+                        </div>
+                        
+                        <!-- Email Field -->
+                        <div class="form-group" id="group-email">
+                            <label for="contact-email">Email Address</label>
+                            <input type="email" id="contact-email" class="form-control" placeholder="john@example.com" required>
+                            <span class="form-error" id="error-email">Please enter a valid email address</span>
+                        </div>
+                        
+                        <!-- Phone Field -->
+                        <div class="form-group" id="group-phone">
+                            <label for="contact-phone">Phone Number</label>
+                            <input type="tel" id="contact-phone" class="form-control" placeholder="10-digit number" required>
+                            <span class="form-error" id="error-phone">Please enter a valid 10-digit phone number</span>
+                        </div>
+                        
+                        <!-- Message Field -->
+                        <div class="form-group" id="group-message">
+                            <label for="contact-message">Message</label>
+                            <textarea id="contact-message" class="form-control" placeholder="How can we help you?" required></textarea>
+                            <span class="form-error" id="error-message">Message is required</span>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary" id="btn-contact-submit">
+                            <i class="fa-solid fa-paper-plane" aria-hidden="true"></i> Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="#" class="logo">
+                    <i class="fa-solid fa-ring logo-icon" aria-hidden="true"></i>
+                    <span>AURA</span>
+                </a>
+                <p>Empowering you with continuous, invisible biometric insights to maximize sleep, energy, and cardiovascular performance.</p>
+                <div class="footer-socials">
+                    <a href="https://twitter.com" target="_blank" aria-label="X (formerly Twitter)"><i class="fa-brands fa-x-twitter" aria-hidden="true"></i></a>
+                    <a href="https://instagram.com" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+                    <a href="https://linkedin.com" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a>
+                    <a href="https://youtube.com" target="_blank" aria-label="YouTube"><i class="fa-brands fa-youtube" aria-hidden="true"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-col">
+                <h4>About</h4>
+                <ul>
+                    <li><a href="#" id="link-our-story">Our Story</a></li>
+                    <li><a href="#" id="link-science">The Science</a></li>
+                    <li><a href="#" id="link-careers">Careers</a></li>
+                    <li><a href="#" id="link-press">Press Kit</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#hero" id="link-home">Home</a></li>
+                    <li><a href="#features" id="link-features">Features</a></li>
+                    <li><a href="#pricing" id="link-pricing">Pricing</a></li>
+                    <li><a href="#faq" id="link-faq">FAQ Support</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col">
+                <h4>Privacy & Terms</h4>
+                <ul>
+                    <li><a href="#" id="link-privacy">Privacy Policy</a></li>
+                    <li><a href="#" id="link-terms">Terms of Service</a></li>
+                    <li><a href="#" id="link-data-security">Data Security</a></li>
+                    <li><a href="#" id="link-returns">Returns & Sizing</a></li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="container footer-bottom">
+            <p>&copy; 2026 Aura Ring Inc. All rights reserved.</p>
+            <div class="footer-legal">
+                <a href="#" id="link-legal-privacy">Privacy Policy</a>
+                <a href="#" id="link-legal-terms">Terms of Use</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <a href="#" id="backToTop" aria-label="Back to top">
+        <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+    </a>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
